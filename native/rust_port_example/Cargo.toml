@@ -1,0 +1,10 @@
+[package]
+name = "rust_port_example"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "rust_port_example"
+path = "src/main.rs"
+
+[dependencies]

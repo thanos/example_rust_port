@@ -1,0 +1,27 @@
+# Elixir
+_build/
+deps/
+*.ez
+*.beam
+/config/*.secret.exs
+
+# Rust
+native/rust_port_example/target/
+native/rust_port_example/Cargo.lock
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment variables
+.env
+.env.local
